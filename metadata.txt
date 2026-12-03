@@ -1,0 +1,5 @@
+ota-type=BLOCK
+post-build=xiaomi/neptune_y2/neptune-y2:7.1.2/N2G48B/20191123:user/test-keys
+post-timestamp=1574477633
+pre-device=neptune-y2
+pre-build=xiaomi/neptune_y2/neptune-y2:7.1.2/N2G48B/20191123:user/test-keys
