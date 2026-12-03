@@ -197,7 +197,7 @@ adb shell getprop sys.oem_unlock_allowed
 adb reboot recovery
 ```
 
-在头显上（用音量/电源键导航）：
+在头显上（用上下/确认键导航）：
 
 ```
 Apply update from ADB
